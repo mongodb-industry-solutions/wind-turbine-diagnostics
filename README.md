@@ -19,7 +19,7 @@ This demonstration showcases MongoDB's Vector Search capabilities for anomaly de
 
 ## Prerequisites
 
-1. [Node.js (tested with v20.8.0)](https://nodejs.org/en/)
+1. [Node.js (v20.19.0 or later; required by the MongoDB driver 7.x)](https://nodejs.org/en/)
 
    - **Usage**: Node.js is used to run our frontend, which powers the user interface and interactions of the demo.
    - **Installation**:
