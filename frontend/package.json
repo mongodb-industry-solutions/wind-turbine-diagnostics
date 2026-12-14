@@ -13,8 +13,8 @@
     "@leafygreen-ui/stepper": "^5.0.6",
     "@leafygreen-ui/tabs": "^14.1.5",
     "dotenv": "^16.4.7",
-    "mongodb": "^6.14.2",
-    "next": "^15.5.28",
+    "mongodb": "^7.9.0",
+    "next": "^15.5.29",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
     "react-hot-toast": "^2.5.2",
@@ -22,5 +22,8 @@
   },
   "devDependencies": {
     "license-checker": "^25.0.1"
+  },
+  "overrides": {
+    "postcss": "8.5.35"
   }
 }
